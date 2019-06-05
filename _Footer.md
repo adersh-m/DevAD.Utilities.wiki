@@ -1,0 +1,1 @@
+2019 - Developed Using Visual Studio - Licenses of products used for development belongs to respective owners.
